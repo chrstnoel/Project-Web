@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <main>
+      <section class="login">
+        <div class="container">
+          <div class="left-side">
+            <h1>WELCOME BACK</h1>
+            <p>Glad to see you again!</p>
+            <div class="background-login">
+              <img
+                src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?q=80&w=2070"
+                alt=""
+              />
+            </div>
+          </div>
+
+          <div class="filling">
+            <form class="form-login" id="form_login">
+              <label for="name">Fullname</label>
+              <input
+                type="text"
+                name="fullname"
+                id="fullname"
+                placeholder="fullname"
+              />
+
+              <label for="email">Email Address</label>
+              <input
+                type="email"
+                name="email"
+                id="email"
+                placeholder="example@gmail.com"
+              />
+
+              <p class="register-redirect">
+                Don't have any account? <a href="register.html">Register</a>
+              </p>
+              <p id="error"></p>
+              <input type="submit" value="Login" />
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

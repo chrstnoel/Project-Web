@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <main>
+      <section class="register">
+        <div class="container">
+          <div class="left-side">
+            <h1>GET STARTED</h1>
+            <p>
+              Let's be our part in our journey to discover all taste worldwide.
+            </p>
+            <div class="background-regist">
+              <img
+                src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?q=80&w=2070"
+                alt=""
+              />
+            </div>
+          </div>
+
+          <div class="filling">
+            <form class="form-register" id="form_register">
+              <label for="name">Fullname</label>
+              <input
+                type="text"
+                name="fullname"
+                id="fullname"
+                placeholder="fullname"
+              />
+
+              <div class="form-row">
+                <label for="dob">Date of Birth</label>
+                <input type="date" name="dob" id="dob" />
+              </div>
+
+              <div class="form-row">
+                <label for="gender">Gender</label>
+                <input type="radio" name="gender" id="gender-male" />
+                <label for="gender-male">Male</label>
+
+                <input type="radio" name="gender" id="gender-female" />
+                <label for="gender-female">Female</label>
+              </div>
+
+              <label for="email">Email Address</label>
+              <input
+                type="email"
+                name="email"
+                id="email"
+                placeholder="example@gmail.com"
+              />
+
+              <label for="tel">Telephone Number</label>
+              <input
+                type="tel"
+                name="phone"
+                id="phone"
+                placeholder="Phone Number"
+              />
+
+              <label for="address">Address</label>
+              <textarea
+                name="address"
+                id="address"
+                placeholder="Address"
+              ></textarea>
+
+              <p class="login-redirect">
+                Already have an account? <a href="login.html">Login</a>
+              </p>
+              <p id="error"></p>
+              <input type="submit" value="Register" />
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
